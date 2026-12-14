@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 245" fill="none">
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" stroke="#88b6a9" stroke-width=".7" opacity=".62"/></pattern>
+<linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#fffbed"/></linearGradient>
+<linearGradient id="green" x2="1" y2="1"><stop stop-color="#48c49d"/><stop offset="1" stop-color="#179777"/></linearGradient>
+<linearGradient id="fill" x2="0" y2="1"><stop stop-color="#47cea2"/><stop offset="1" stop-color="#b7f5d9"/></linearGradient>
+<path id="star" d="M0 -12Q1 -1 10 0Q1 1 0 12Q-1 1 -10 0Q-1 -1 0 -12"/>
+</defs>
+<path d="M82 185Q68 117 153 91C239 65 273 4 362 26S488 160 401 192Q221 259 82 185" fill="#beecd9" opacity=".69"/>
+<ellipse cx="251" cy="126" rx="226" ry="65" stroke="#4da48b" stroke-dasharray="5 6" transform="rotate(-13 251 126)"/>
+<ellipse cx="267" cy="206" rx="170" ry="13" fill="#195849" opacity=".10"/>
+<g stroke="#15584c" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M129 123 286 98 393 151V175L245 216Q237 218 230 215L121 163Q105 153 115 129Z" fill="#0c6a5c"/>
+<path d="M233 187 385 151Q379 159 385 172L237 209" fill="#fff5d7"/>
+<path d="M246 196 379 161M252 201 356 175" stroke="#d0bb89" stroke-width="1"/>
+<path d="M120 123 272 94 393 148Q396 151 391 153L239 193 119 137Q110 130 120 123Z" fill="#35af8a"/>
+<path d="M121 123Q110 125 111 143T120 162L234 216Q228 200 239 192Z" fill="#14836c"/>
+<path d="M133 133Q126 139 129 161M142 137Q135 145 138 165M207 168Q199 176 202 197M216 172Q208 180 211 201" stroke="#fcd173" stroke-width="3"/>
+<path d="M314 182 338 175 361 187 348 188 345 197Z" fill="#faad43"/>
+<g transform="translate(10 -26) rotate(5 242 150)">
+<path d="M140 127 284 93 386 140 389 167 243 204 134 162Q122 141 140 127Z" fill="#e9992b"/>
+<path d="M241 179 382 143Q377 150 382 164L243 198" fill="#fffce9"/>
+<path d="M255 186 374 155M285 184 362 164" stroke="#d0bb89" stroke-width="1"/>
+<path d="M137 126 278 91 387 137Q390 140 386 142L243 181Z" fill="#ffdf83"/>
+<path d="M137 126Q120 136 133 162L243 204Q237 193 243 181Z" fill="#ffc452"/>
+<path d="M147 139 223 170" stroke="#fff6ca" stroke-width="5"/>
+</g>
+<path d="M125 74 271 43 381 89 382 123 240 160 121 110Q108 94 125 74Z" fill="#075c51"/>
+<path d="M237 126 375 93Q370 103 375 119L238 153" fill="#fffce9"/>
+<path d="M242 135 365 105M250 141 372 111" stroke="#b2c9bb" stroke-width="1"/>
+<path d="M125 74 269 39Q273 38 278 40L382 86Q387 89 382 93L239 130Z" fill="url(#green)"/>
+<path d="M125 74Q107 84 121 110L239 160Q232 145 239 130Z" fill="#218971"/>
+<path d="M143 87Q136 97 141 115M215 120Q207 131 212 145" stroke="#92dac3" stroke-width="3"/>
+<path d="M168 107 192 118" stroke="#e6fff1" stroke-width="4"/>
+<g transform="translate(156 8) rotate(-10 95 70)">
+<path d="M25 19H204Q197 114 155 144H-24Q14 123 25 19" fill="url(#paper)"/>
+<path d="M25 19H204Q197 114 155 144H-24Q14 123 25 19" fill="url(#grid)" stroke="none"/>
+<path d="M28 108Q58 41 96 82T170 41L156 108Z" fill="url(#fill)" opacity=".65" stroke="none"/>
+<path d="M14 108H178m-6-4 6 4-6 4M41 132 60 28l-6 7m6-7 3 8" stroke-width="1.4"/>
+<path d="M20 126Q55 38 96 82T176 32" stroke="#108769" stroke-width="3.5"/>
+<path d="M67 69V108M125 98V108M162 60V108" stroke-dasharray="3 3" stroke-width="1.2"/>
+<g fill="#ffbe45"><circle cx="67" cy="69" r="4"/><circle cx="125" cy="98" r="4"/><circle cx="162" cy="60" r="4"/></g>
+<text x="91" y="54" font-size="21" font-family="Georgia,serif" font-style="italic" fill="#164b42" stroke="none">f(x)</text>
+</g>
+<g transform="translate(322 189) rotate(-45)">
+<path d="M0 0 25 -8H145Q153 0 145 8H25Z" fill="#ffd367"/>
+<path d="M25 0H131V7H25" fill="#f5a22f" stroke="none"/>
+<path d="M0 0 25 -8 22 -3 25 1 22 4 25 8Z" fill="#fff1ca"/>
+<path d="M0 0 9 -3V3Z" fill="#164b42"/>
+<path d="M126 -8V8H134V-8Z" fill="#e7fff5"/><path d="M134 -8H145Q153 0 145 8H134Z" fill="#ff966e"/>
+</g></g>
+<g fill="#228c74" font-family="Georgia,serif" font-style="italic"><text x="67" y="104" font-size="48" transform="rotate(-13 67 104)">∫</text><text x="392" y="69" font-size="35" transform="rotate(13 392 69)">π</text><text x="61" y="191" font-size="27" transform="rotate(11 61 191)">x²</text></g>
+<use href="#star" x="127" y="39" fill="#ffb333"/><use href="#star" x="433" y="170" fill="#ffb333"/><use href="#star" x="105" y="196" fill="#16957b"/><use href="#star" x="452" y="78" fill="#16957b"/>
+<circle cx="45" cy="129" r="4" fill="#ffb333"/><circle cx="367" cy="29" r="4" fill="#179676"/>
+</svg>
